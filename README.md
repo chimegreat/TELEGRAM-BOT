@@ -1,4 +1,4 @@
-# 🚀 CUpay Telegram Bot 
+# 🚀 Cupay Telegram Bot 
 ---
 
 ## ⚙️ Setup
