@@ -7,8 +7,12 @@ from webhook import webhook_router
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
+
     await tg_app.initialize()
-    await tg_app.bot.set_webhook(WEBHOOK_URL)
+    if WEBHOOK_URL:
+        await tg_app.bot.set_webhook(WEBHOOK_URL)
+    else:
+        await tg_app.run_polling()
     yield
     await tg_app.shutdown()
 
