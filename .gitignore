@@ -125,9 +125,9 @@ staticfiles/
 
 # Environments
 
-.venv
-.env
-venv/
+# .venv
+# .env
+# venv/
 
 env.bak/
 venv.bak/

@@ -44,6 +44,5 @@ api_app = FastAPI(lifespan=lifespan)
 
 # Mount webhook routes
 api_app.include_router(webhook_router)
-
 if __name__ == "__main__":
     uvicorn.run(api_app, host="127.0.0.1", port=8000)
