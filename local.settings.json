@@ -1,0 +1,20 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+
+    "BOT_TOKEN": "123456:adfaadfas-sdasd-asdfasagasdfasdfal" ,
+    "WEBHOOK_URL": "https://<your-function-name>.azurewebsites.net/api/webhook",
+
+    "USER_PIN": "https://api-sandbox.accessbankplc.com/pin/VerifyCovenantPin/VerifyCovenantPin",
+    "USER": "https://api-sandbox.accessbankplc.com/user/FetchUserAccounts",
+    "GENERATE_CODE": "https://api-sandbox.accessbankplc.com/fastpayapi/generateCode",
+    "ENCRYPT_KEY": "9bc13d77685ab7c4",
+    "ENCRYPT_IV": "Oe%bb72i%vYW8U)d",
+    "API_KEY": "c1802bf9eccc41eba41d0ea93d3f562b",
+    "AUTH_KEY": "CHDeKkG0lxLZ3syGJ6aXDf==",
+    "CHANNEL_CODE": "CHOWDOM"
+  }
+}
+"8477660359:AAGovhm-sisYB-kXxQzzvQAK7F2LKD6vLkM"

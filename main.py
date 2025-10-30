@@ -35,9 +35,10 @@ async def lifespan(app: FastAPI):
             await polling_task
         except asyncio.CancelledError:
             pass
-
+    await tg_app.updater.stop()
     await tg_app.stop()
     await tg_app.shutdown()
+    print("Bot shut down!")
 
 
 api_app = FastAPI(lifespan=lifespan)

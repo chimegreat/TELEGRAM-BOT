@@ -1,6 +1,4 @@
 from dotenv import load_dotenv
-from telegram.ext import Application, CommandHandler
-from fastapi import FastAPI
 import os
 
 load_dotenv()
